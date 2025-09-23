@@ -45,13 +45,13 @@ def home(request):
         form.fields['tipo_cuenta'].choices = tipo_cuenta
         form.fields['tipo_monto'].choices = valores_tipo_monto
 
-    # Rango fijo de años solicitado (1995 - 2025)
+    # Rango fijo de años solicitado (2000 - 2025)
     from datetime import date
     current_year = date.today().year
-    years_range = list(range(1995, 2026))
+    years_range = list(range(2000, 2026))
     # Garantizar que current_year esté dentro del rango para selección por defecto
-    if current_year < 1995:
-        current_year = 1995
+    if current_year < 2000:
+        current_year = 2000
     elif current_year > 2025:
         current_year = 2025
 
